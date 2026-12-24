@@ -1,0 +1,9 @@
+Date,Location,MinTemp,MaxTemp,Rainfall,Evaporation,Sunshine,WindGustDir,WindGustSpeed,WindDir9am,WindDir3pm,WindSpeed9am,WindSpeed3pm,Humidity9am,Humidity3pm,Pressure9am,Pressure3pm,Cloud9am,Cloud3pm,Temp9am,Temp3pm,RainToday,RainTomorrow
+2009-01-03,Sydney,12,24,0,NA,4,W,30,W,W,8,12,71,48,1000,1002,NA,NA,14,17,No,NA
+2009-01-04,Melbourne,12,22,4.2,NA,5,W,30,W,N,8,6,71,48,1007,1002,NA,NA,14,17,Yes,NA
+2010-03-15,Sydney,12,20,8.4,NA,3,W,30,W,WSW,8,13,71,48,1007.1,1002,NA,NA,14,17,Yes,NA
+2011-02-01,Sydney,12,28,0,NA,9.5,W,30,W,SW,8,7,71,48,1006,1002,NA,NA,14,17,No,NA
+2009-03-10,Adelaide,12,19,NA,NA,NA,W,30,W,SSW,8,9,71,48,999.9,1002,NA,NA,14,17,Yes,NA
+2009-11-03,Melbourne,12,27,0.6,NA,10,W,30,W,S,8,11,71,48,NA,1002,NA,NA,14,17,No,NA
+2010-04-04,Sydney,12,NA,2.4,NA,NA,W,30,W,NA,8,NA,71,48,1003,1002,NA,NA,14,17,Yes,NA
+2008-07-12,Adelaide,12,16,2,NA,1.5,W,30,W,E,8,18,71,48,1010,1002,NA,NA,14,17,Yes,NA

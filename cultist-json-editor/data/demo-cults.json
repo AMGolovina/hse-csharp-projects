@@ -1,0 +1,37 @@
+{
+  "elements": [
+    {
+      "id": "demo.one",
+      "label": "Пример культа 1",
+      "description": "Демонстрационная запись.",
+      "unique": true,
+      "aspects": {
+        "example": 2
+      },
+      "slots": [
+        {
+          "id": "demo.slot",
+          "label": "Пример слота",
+          "actionid": "demo.action",
+          "required": {
+            "example": 1
+          },
+          "forbidden": {},
+          "description": "Описание тестового слота."
+        }
+      ],
+      "icon": ""
+    },
+    {
+      "id": "demo.two",
+      "label": "Пример культа 2",
+      "description": "Вторая демонстрационная запись.",
+      "unique": false,
+      "aspects": {
+        "example": 3
+      },
+      "slots": [],
+      "icon": ""
+    }
+  ]
+}

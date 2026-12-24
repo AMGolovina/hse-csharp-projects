@@ -1,0 +1,7 @@
+bin/
+obj/
+.DS_Store
+/WorkingFiles/config.txt
+/WorkingFiles/output-*.txt
+/WorkingFiles/*.tmp
+/WorkingFiles/config.lock
